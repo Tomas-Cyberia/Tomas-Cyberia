@@ -16,7 +16,9 @@ Avant cela : génie mécanique, automatisme et robotique industrielle
 
 ## Aujourd'hui
 
-Je suis analyste financier indépendant et je dirige [Cyberia](https://cyberiaclub.fr), mon entreprise d'éducation financière. J'y apprends à chacun à gérer ses finances en autonomie : budget, épargne et placements d'abord, puis la bourse, l'immobilier et la fiscalité. Le site propose des simulateurs gratuits, un point complet sur sa situation, et deux clubs, le Club Wealth pour investir dans la durée et le Club Trading pour apprendre le trading.
+Je suis analyste financier indépendant et je dirige [Cyberia](https://cyberiaclub.fr). Avec Cyberia, chacun gagne en autonomie en gardant un interlocuteur tout au long de ses projets personnels, de la gestion de ses finances à ses placements. Le but est qu'il puisse ensuite tout gérer sur le long terme, sans dépendre de personne, à un prix connu d'avance et sans pourcentage prélevé sur ce qu'il place.
+
+J'ai aussi pour ambition de bâtir la plus grande communauté francophone autour de deux pôles : l'investissement, pour construire et tenir un portefeuille dans la durée, et la dynamique de marché, pour lire les mouvements du marché au jour le jour.
 
 - Formé CIF, IOBSP et IAS niveau 1 (investissement, crédit, assurance), j'ai aussi réussi l'examen de certification AMF.
 - Je ne suis pas inscrit à l'ORIAS, et c'est un choix : je ne recommande et ne vends aucun produit financier.

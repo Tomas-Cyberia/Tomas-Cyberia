@@ -2,37 +2,66 @@
 
 <img src="banniere-github.jpg" alt="Cyberia : les indicateurs TradingView, en Pine Script" width="100%">
 
+# Tomas SOUSA
+
+**Analyste financier indépendant · Dirigeant de [Cyberia](https://cyberiaclub.fr)**
+
+Avant cela : génie mécanique, automatisme et robotique industrielle
+
+[![Cyberia](https://img.shields.io/badge/Cyberia-cyberiaclub.fr-0D1325?style=flat-square)](https://cyberiaclub.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tomass--sousa-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tomass-sousa/)
+![Profile views](https://komarev.com/ghpvc/?username=Toast-Cyberia&style=flat-square&color=blue)
+
 </div>
 
-## Cyberia
+## Aujourd'hui
 
-[Cyberia](https://cyberiaclub.fr) est mon club de trading et d'investissement. J'y écris les parcours de formation, et j'y développe des indicateurs TradingView en Pine Script, chacun avec sa notice complète.
+Je suis analyste financier indépendant et je dirige [Cyberia](https://cyberiaclub.fr), mon entreprise d'éducation financière. J'y apprends à chacun à gérer ses finances en autonomie : budget, épargne et placements d'abord, puis la bourse, l'immobilier et la fiscalité. Le site propose des simulateurs gratuits, un point complet sur sa situation, et deux clubs, le Club Wealth pour investir dans la durée et le Club Trading pour apprendre le trading.
+
+- Formé CIF, IOBSP et IAS niveau 1 (investissement, crédit, assurance), j'ai aussi réussi l'examen de certification AMF.
+- Je ne suis pas inscrit à l'ORIAS, et c'est un choix : je ne recommande et ne vends aucun produit financier.
+- Trader financé chez Lucid Trading sur deux comptes. Mes stratégies reposent sur le trend following, l'order flow, le footprint et les expositions gamma et vanna des options (GEX et VEX).
+- Sur les marchés pour mon propre compte depuis 2021.
+
+## Les indicateurs de Cyberia
+
+Je développe les indicateurs TradingView de Cyberia en Pine Script, chacun avec sa notice complète.
 
 - **[EMA · RSI](https://github.com/Tomas-Cyberia/EMA_RSI)** : la tendance, en daily et weekly. Les moyennes mobiles et le RSI dans un seul indicateur.
 - **[Sessions · Liquidité](https://github.com/Tomas-Cyberia/Sessions_Liquidite)** : le court terme, en intraday. Les séances, la liquidité au sens ICT / SMC, les zones H4 et les plans de la stratégie d'école.
 
 Des aides à la lecture du graphique, sans promesse de résultat.
 
-<div align="center">
+## Parcours
 
-# Tomas SOUSA
+- **Depuis 2026 · Cyberia**, analyste financier indépendant et dirigeant : accompagnement, formation, simulateurs et indicateurs TradingView.
+- **2026 · Noremat**, documentation technique : manuels industriels, vues éclatées CAO, gestion ERP.
+- **2025 · ArcelorMittal Research**, bureau d'études : systèmes de levage et dispositifs de mesure laser.
+- **2023 · Hackathon IUT Metz**, médaille d'argent : une solution logicielle et matérielle d'optimisation de trajets.
 
-**Automatisme · Robotique industrielle · Conception mécanique**
+## Avant Cyberia : l'ingénierie
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tomass--sousa-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tomass-sousa/)
-![Profile views](https://komarev.com/ghpvc/?username=Toast-Cyberia&style=flat-square&color=blue)
+Diplômé en génie mécanique, je me suis spécialisé en automatisme et en robotique industrielle. J'ai travaillé en bureau d'études chez ArcelorMittal Research, sur des systèmes de levage et de mesure laser, puis en documentation technique chez Noremat, sur l'intégration de bras et de véhicules porteurs. Les projets ci-dessous datent de cette période.
 
-</div>
+### [Grafcet SFC Simulator](https://github.com/Tomas-Cyberia/grafcet-sfc-simulator)
+Moteur GRAFCET générique (IEC 61131-3) appliqué à un convoyeur de tri industriel. Simule capteurs, actionneurs et statistiques de production. Visualisation matplotlib du schéma SFC et des résultats.
 
-## À propos
+`Python` · `Automatisme` · `IEC 61131-3` · `matplotlib`
 
-Diplômé en génie mécanique, je me spécialise en automatisme et en robotique industrielle.
+### [PID Controller](https://github.com/Tomas-Cyberia/PID-Controller)
+Implémentation d'un régulateur PID en C++ pour la régulation de vitesse moteur. Gestion du pas de temps avec `std::chrono`, simulation de la réponse du système.
 
-J'ai travaillé en bureau d'études chez ArcelorMittal Research, sur des systèmes de levage et de mesure laser, puis en documentation technique chez Noremat, sur l'intégration de bras et de véhicules porteurs.
+`C++` · `Régulation` · `Contrôle moteur`
 
-Ici, je publie les indicateurs de Cyberia et mes projets personnels en automatisme et en robotique : Grafcet, régulation PID, ROS.
+### [ROS Basic Control](https://github.com/Tomas-Cyberia/ROS-Basic-Control)
+Téléopération d'un robot mobile via ROS (Noetic / Melodic). Publication de commandes `geometry_msgs/Twist` sur `/cmd_vel` depuis le clavier, avec arrêt sécurisé sur interruption.
+
+`Python` · `ROS` · `Robotique mobile`
 
 ## Compétences techniques
+
+### Marchés et indicateurs
+![Pine Script](https://img.shields.io/badge/Pine%20Script-TradingView-131722?style=flat-square&logo=tradingview&logoColor=white)
 
 ### Automatisme et robotique
 ![Grafcet](https://img.shields.io/badge/Grafcet-IEC%2061131--3-0055A4?style=flat-square)
@@ -52,32 +81,9 @@ Ici, je publie les indicateurs de Cyberia et mes projets personnels en automatis
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## Projets en automatisme et robotique
-
-### [Grafcet SFC Simulator](https://github.com/Tomas-Cyberia/grafcet-sfc-simulator)
-Moteur GRAFCET générique (IEC 61131-3) appliqué à un convoyeur de tri industriel. Simule capteurs, actionneurs et statistiques de production. Visualisation matplotlib du schéma SFC et des résultats.
-
-`Python` · `Automatisme` · `IEC 61131-3` · `matplotlib`
-
-### [PID Controller](https://github.com/Tomas-Cyberia/PID-Controller)
-Implémentation d'un régulateur PID en C++ pour la régulation de vitesse moteur. Gestion du pas de temps avec `std::chrono`, simulation de la réponse du système.
-
-`C++` · `Régulation` · `Contrôle moteur`
-
-### [ROS Basic Control](https://github.com/Tomas-Cyberia/ROS-Basic-Control)
-Téléopération d'un robot mobile via ROS (Noetic / Melodic). Publication de commandes `geometry_msgs/Twist` sur `/cmd_vel` depuis le clavier, avec arrêt sécurisé sur interruption.
-
-`Python` · `ROS` · `Robotique mobile`
-
-## Expériences clés
-
-- **2026 · Noremat**, documentation technique : manuels industriels, vues éclatées CAO, gestion ERP.
-- **2025 · ArcelorMittal Research**, bureau d'études : systèmes de levage et dispositifs de mesure laser.
-- **2023 · Hackathon IUT Metz**, médaille d'argent : une solution logicielle et matérielle d'optimisation de trajets.
-
 ## Langues
 
-- **Français** et **portugais / brésilien** : langues maternelles (C2)
+- **Français** et **portugais (Brésil)** : langues maternelles (C2)
 - **Anglais** : professionnel, B2 (TOEIC 870/990)
 - **Espagnol** : intermédiaire, B1
 
